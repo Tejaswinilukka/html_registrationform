@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body bgcolor="lightblue">
+    <center>
+        <h2>Student Registration Form</h2>
+        <form action="submit_registration.php"  >
+            <!-- Hidden Field -->
+            <input type="hidden" name="form_type" value="student_registration">
+            <table cellpadding="5">
+                <!-- Full Name -->
+                <tr>
+                    <td><label>Full Name:</label></td>
+                    <td><input type="text" name="full_name" required></td>
+                </tr>
+                <!-- Password -->
+                <tr>
+                    <td><label>Password:</label></td>
+                    <td><input type="password" name="password" required></td>
+                </tr>
+                <!-- Gender -->
+                <tr>
+                    <td><label>G    ender:</label></td>
+                    <td>
+                        <input type="radio" name="gender" value="male"> Male
+                        <input type="radio" name="gender" value="female"> Female
+                        <input type="radio" name="gender" value="other"> Other
+                    </td>
+                </tr>
+                <!-- Subjects -->
+                <tr>
+                    <td><label>Select Subjects:</label></td>
+                    <td>
+                        <input type="checkbox" name="subject_math" value="Mathematics"> Mathematics<br>
+                        <input type="checkbox" name="subject_sci" value="Science"> Science<br>
+                        <input type="checkbox" name="subject_eng" value="English"> English
+                    </td>
+                </tr>
+                <!-- Address -->
+                <tr>
+                    <td><label>Address:</label></td>
+                    <td>
+                        <textarea name="address" rows="4" cols="40" placeholder="Enter your address here..."></textarea>
+                    </td>
+                </tr>
+                <!-- Choose Course -->
+                <tr>
+                    <td><label>Choose Course:</label></td>
+                    <td>
+                        <select name="course">
+                            <option value="select">--Select Course--</option>
+                            <option value="btech">B.Tech</option>
+                            <option value="bba">BBA</option>
+                            <option value="bca">BCA</option>
+                            <option value="mba">MBA</option>
+                            <option value="mtech">M.Tech</option>
+                        </select>
+                    </td>
+                </tr>
+                <!-- File Upload -->
+                <tr>
+                    <td><label>Upload Photo:</label></td>
+                    <td><input type="file" name="photo"></td>
+                </tr>
+                <!-- Submit and Reset -->
+                <tr>
+                    <td></td>
+                    <td>
+                        <input type="submit" value="Submit">
+                        <input type="reset" value="Reset">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </center>
+</body>
+</html>
