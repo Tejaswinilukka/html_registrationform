@@ -1,0 +1,35 @@
+Student Registration Form
+📌 Project Overview
+This project is a simple HTML-based Student Registration Form designed for collecting basic student details. The form includes fields for name, password, gender, subject selection, address, course selection, and file upload functionality.
+
+It demonstrates the use of HTML form elements such as:
+
+Text inputs
+
+Password inputs
+
+Radio buttons
+
+Checkboxes
+
+Textareas
+
+Dropdown (select menu)
+
+File upload
+
+Hidden fields
+
+✨ Features
+✅ User-friendly registration form layout
+✅ Collects multiple subjects using checkboxes
+✅ Supports multiple gender options
+✅ Dropdown menu to select a course
+✅ File upload for photo submission
+✅ Submit and Reset buttons for form actions
+✅ Hidden field to pass additional data
+
+🛠️ Technologies Used
+HTML5
+
+Basic CSS (background color)
